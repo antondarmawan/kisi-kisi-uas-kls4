@@ -9,10 +9,10 @@
   const LETTERS = ["A", "B", "C", "D", "E"];
   const TYPE_LABEL = { pg: "Pilihan Ganda", isian: "Isian Singkat", uraian: "Uraian" };
   // Urutan tombol mapel di beranda (sesuai brief)
-  const ORDER = ["pkn", "indo", "pai", "mtk", "ipas", "sunda", "arab"];
+  const ORDER = ["pkn", "indo", "pai", "mtk", "ipas", "sunda", "arab", "inggris"];
   const BUTTON_NAME = {
     pkn: "PKN", indo: "Bahasa Indonesia", pai: "Pendidikan Agama Islam",
-    mtk: "Matematika", ipas: "IPAS", sunda: "Bahasa Sunda", arab: "Bahasa Arab",
+    mtk: "Matematika", ipas: "IPAS", sunda: "Bahasa Sunda", arab: "Bahasa Arab", inggris: "Bahasa Inggris",
   };
 
   /* ---------------- Storage (aman jika diblokir) ---------------- */
